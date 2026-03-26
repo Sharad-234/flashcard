@@ -1,0 +1,95 @@
+.flashcard-container {
+  perspective: 1000px;
+}
+
+.flashcard {
+  width: 100%;
+  height: 280px;
+  position: relative;
+  cursor: pointer;
+  transform-style: preserve-3d;
+}
+
+.flashcard.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-front, .flashcard-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 15px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.flashcard-front {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 10px 40px rgba(37, 99, 235, 0.08);
+  color: #0F172A;
+  transform: rotateY(0deg);
+}
+
+.flashcard-back {
+  background: rgba(254, 240, 138, 0.85); /* Translucent Soft Yellow */
+  backdrop-filter: blur(20px);
+  border-radius: 24px;
+  border: 1px solid rgba(253, 224, 71, 0.5);
+  box-shadow: 0 10px 40px rgba(250, 204, 21, 0.15);
+  color: #0F172A;
+  transform: rotateY(180deg);
+}
+
+.card-label {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  font-weight: 600;
+}
+
+.card-content {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  text-align: center;
+  word-wrap: break-word;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+}
+
+.flip-hint {
+  font-size: 0.75rem;
+  text-align: center;
+  opacity: 0.7;
+  font-style: italic;
+}
+
+.delete-card-btn {
+  margin-top: 0.75rem;
+  padding: 0.5rem;
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.3s;
+  width: 100%;
+  font-weight: 600;
+}
+
+.delete-card-btn:hover {
+  background: #ff3838;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 71, 87, 0.3);
+}

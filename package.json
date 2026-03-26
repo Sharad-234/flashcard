@@ -1,0 +1,28 @@
+{
+  "homepage": "https://Sharad-234.github.io/flashcard",
+  "name": "flashcard-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A flashcard learning application",
+  "type": "module",
+  "scripts": {
+    "dev": "cd flashcards && npm run dev",
+    "build": "cd flashcards && npm run build",
+    "preview": "cd flashcards && npm run preview",
+    "lint": "cd flashcards && npm run lint",
+    "install-all": "npm install && cd flashcards && npm install",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d flashcards/dist"
+  },
+  "keywords": [
+    "flashcard",
+    "learning",
+    "react",
+    "vite"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
