@@ -26,3 +26,15 @@
     "gh-pages": "^6.3.0"
   }
 }
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "vite": "^8.0.1"
+>>>>>>> 01a93599c6e0e0e072ca0c7fe6a7d7d1c43b41b0
+  }
+}
